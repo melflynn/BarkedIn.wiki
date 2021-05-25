@@ -16,7 +16,7 @@
 ### 5. Posts/Likes/Comments (1 day)
 - Users will be able to create posts, like and comment on posts to populate the newsfeed
 
-### 6. Connections (1 day)
+### 6. Connections (3 days)
 - Users will be able to connect with other users
 - Users will be shown possible connections that they are not already connected with
 - Logic will be built in to show the degree of connectivity between users (i.e. 2nd connection, etc.)
