@@ -28,3 +28,23 @@ Joins Table
 | `body`       | text          | not null                       |
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
+
+## `comments`
+| **Column**          | **Data Type** | **Details**                    |
+|---------------------|---------------|--------------------------------|
+| `id`                | integer       | not null, primary key          |
+| `post_id`           | integer       | not null, indexed, foreign key |
+| `author_id`         | integer       | not null, indexed, foreign key |
+| `parent_comment_id` | integer       | not null, indexed, foreign key |
+| `body`              | string        | not null                       |
+| `created_at`        | datetime      | not null                       |
+| `updated_at`        | datetime      | not null                       |
+
+## `likes`
+| **Column**   | **Data Type** | **Details**                    |
+|--------------|---------------|--------------------------------|
+| `id`         | integer       | not null, primary key          |
+| `post_id`    | integer       | not null, indexed, foreign key |
+| `liker_id`   | integer       | not null, indexed, foreign key |
+| `created_at` | datetime      | not null                       |
+| `updated_at` | datetime      | not null                       |
