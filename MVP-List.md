@@ -7,5 +7,18 @@
 -Users can use a demo login to try the site
 -Users can't use certain features without logging in (writing or liking posts, making connections)
 
-### 3. Production ReadME
+### 3. Profiles
+-Users will have a profile page that displays their bio, skills, connections and activity
+
+### 4. News Feed
+-Users will have access to a news feed that shows posts and interactions from their connections
+
+### 5. Posts/Likes/Comments
+-Users will be able to create posts, like and comment on posts to populate the newsfeed
+
+### 6. Connections
+-Users will be able to connect with other users
+-Users will be shown possible connections that they are not already connected with
+
+### 7. Production ReadME (0.5 days)
 
