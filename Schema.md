@@ -78,4 +78,10 @@ Joins Table
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-
+## Companies
+| **Column**   | **Data Type** | **Details**           |
+|--------------|---------------|-----------------------|
+| `id`         | integer       | not null, primary key |
+| `name`       | string        | not null              |
+| `created_at` | datetime      | not null              |
+| `updated_at` | datetime      | not null              |
