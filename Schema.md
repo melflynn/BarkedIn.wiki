@@ -50,8 +50,6 @@ Joins Table
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
 
-## Bonus
-
 ## `skills`
 | **Column**   | **Data Type** | **Details**           |
 |--------------|---------------|-----------------------|
@@ -69,6 +67,9 @@ Joins Table
 | `skill_id`   | integer       | not null, indexed, foreign key |
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
+
+
+## Bonus
 
 ## `endorsements`
 | **Column**      | **Data Type** | **Details**                    |
