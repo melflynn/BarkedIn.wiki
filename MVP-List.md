@@ -4,11 +4,11 @@
 
 ### 2. User Authentication (2 days)
 * Users can sign up, sign in, log out
--Users can use a demo login to try the site
--Users can't use certain features without logging in (writing or liking posts, making connections)
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (writing or liking posts, making connections)
 
 ### 3. Profiles (2 days)
--Users will have a profile page that displays their bio, skills, connections and activity
+- Users will have a profile page that displays their bio, skills, connections and activity
 
 ### 4. News Feed (3 days)
 -Users will have access to a news feed that shows posts and interactions from their connections
