@@ -48,3 +48,34 @@ Joins Table
 | `liker_id`   | integer       | not null, indexed, foreign key |
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
+
+## Bonus
+
+## `skills`
+| **Column**   | **Data Type** | **Details**           |
+|--------------|---------------|-----------------------|
+| `id`         | integer       | not null, primary key |
+| `title`      | string        | not null, unique      |
+| `created_at` | datetime      | not null              |
+| `updated_at` | datetime      | not null              |
+
+## `user_skills`
+Joins Table
+| **Column**   | **Data Type** | **Details**                    |
+|--------------|---------------|--------------------------------|
+| `id`         | integer       | not null, primary key          |
+| `user_id`    | integer       | not null, indexed, foreign key |
+| `skill_id`   | integer       | not null, indexed, foreign key |
+| `created_at` | datetime      | not null                       |
+| `updated_at` | datetime      | not null                       |
+
+## `endorsements`
+| **Column**      | **Data Type** | **Details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `user_skill_id` | integer       | not null, indexed, foreign key |
+| `endorser_id`   | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+
