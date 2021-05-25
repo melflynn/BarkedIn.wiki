@@ -35,12 +35,13 @@ Joins Table
 | `id`                | integer       | not null, primary key          |
 | `post_id`           | integer       | not null, indexed, foreign key |
 | `author_id`         | integer       | not null, indexed, foreign key |
-| `parent_comment_id` | integer       | not null, indexed, foreign key |
+| `parent_comment_id` | integer       | optional, indexed, foreign key |
 | `body`              | string        | not null                       |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
 ## `likes`
+Joins Table
 | **Column**   | **Data Type** | **Details**                    |
 |--------------|---------------|--------------------------------|
 | `id`         | integer       | not null, primary key          |
@@ -78,10 +79,21 @@ Joins Table
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-## Companies
+## `companies`
 | **Column**   | **Data Type** | **Details**           |
 |--------------|---------------|-----------------------|
 | `id`         | integer       | not null, primary key |
 | `name`       | string        | not null              |
 | `created_at` | datetime      | not null              |
 | `updated_at` | datetime      | not null              |
+
+## `messages`
+| **Column**          | **Data Type** | **Details**                    |
+|---------------------|---------------|--------------------------------|
+| `id`                | integer       | not null, primary key          |
+| `author_id`         | integer       | not null, indexed, foreign key |
+| `recipient_id`      | integer       | not null, indexed, foreign key |
+| `parent_message_id` | integer       | optional, indexed, foreign key |
+| `body`              | text          | not null                       |
+| `created_at`        | datetime      | not null                       |
+| `updated_at`        | datetime      | not null                       |
