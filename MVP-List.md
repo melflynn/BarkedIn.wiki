@@ -22,3 +22,17 @@
 
 ### 7. Production ReadME (0.5 days)
 
+### Bonus (if time)
+#### Endorsements
+-Users have the ability to endorse skills for their connections
+
+#### Search
+-Users can search for other users
+
+#### Messaging
+-Users can direct message other users
+
+#### Companies that are hiring
+-Users can view companies that are hiring 
+-Users can view which of their connections work at those companies
+
