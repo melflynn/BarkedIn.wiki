@@ -10,11 +10,21 @@
 | `created_at`        | datetime      | not null                      |
 | `updated_at`        | datetime      | not null                      |
 
+## `connections`
+Joins Table
+| **Column**      | **Data Type** | **Details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `connection_id` | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
 ## `posts`
-| **Column**   | **Data Type** | **Details**           |
-|--------------|---------------|-----------------------|
-| `id`         | integer       | not null, primary key |
-| `author_id`  | integer       | not null, foreign key |
-| `body`       | text          | not null              |
-| `created_at` | datetime      | not null              |
-| `updated_at` | datetime      | not null              |
+| **Column**   | **Data Type** | **Details**                    |
+|--------------|---------------|--------------------------------|
+| `id`         | integer       | not null, primary key          |
+| `author_id`  | integer       | not null, indexed, foreign key |
+| `body`       | text          | not null                       |
+| `created_at` | datetime      | not null                       |
+| `updated_at` | datetime      | not null                       |
