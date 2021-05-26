@@ -7,6 +7,7 @@
 | `last_name`               | string        | not null, indexed             |
 | `email`                   | string        | not null, indexed, unique     |
 | `job_title`               | string        |                               |
+| `location`                | string        |                               |
 | `about_me`                | string        |                               |
 | `password_digest`         | string        | not null, unique              |
 | `session_token`           | string        | not null, indexed, unique     |
