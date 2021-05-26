@@ -13,13 +13,13 @@
 | `created_at`              | datetime      | not null                      |
 | `updated_at`              | datetime      | not null                      |
 
-```has_many :connections
-has_many :posts
-has_many :comments
-has_many :reactions
-has_many :user_skills
-```
-
+- has_many :connections
+- has_many :connected_users through :connections
+- has_many :posts
+- has_many :comments
+- has_many :reactions
+- has_many :user_skills
+- has_many :skills through :user_skills
 
 ## `connections`
 Joins Table
@@ -31,6 +31,9 @@ Joins Table
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
+- belongs_to :user
+- belongs_to :connection
+
 ## `posts`
 | **Column**   | **Data Type** | **Details**                    |
 |--------------|---------------|--------------------------------|
@@ -39,6 +42,10 @@ Joins Table
 | `body`       | text          | not null                       |
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
+
+- belongs_to :author
+- has_many :comments
+- has_many :reactions
 
 ## `comments`
 | **Column**          | **Data Type** | **Details**                    |
@@ -51,16 +58,27 @@ Joins Table
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
+- belongs_to :post
+- belongs_to :author
+- belongs_to (optional) :parent_comment
+- has_many :replies
+- has_many :reactions
+
 ## `reactions`
 Joins Table
 | **Column**        | **Data Type** | **Details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
-| `post_id`         | integer       | not null, indexed, foreign key |
+| `post_id`         | integer       | indexed, foreign key           |
+| `comment_id`      | integer       | indexed, foreign key           |
 | `liker_id`        | integer       | not null, indexed, foreign key |
 | `reaction_type`   | string        | not null                       |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
+
+- belongs_to (optional) :post
+- belongs_to (optional) :comment
+- belongs_to :liker
 
 ## `skills`
 | **Column**   | **Data Type** | **Details**           |
@@ -69,6 +87,9 @@ Joins Table
 | `title`      | string        | not null, unique      |
 | `created_at` | datetime      | not null              |
 | `updated_at` | datetime      | not null              |
+
+- has_many :user_skills
+- has_many :users_with_skill through :user_skills
 
 ## `user_skills`
 Joins Table
@@ -80,6 +101,8 @@ Joins Table
 | `created_at` | datetime      | not null                       |
 | `updated_at` | datetime      | not null                       |
 
+- belongs_to :user
+- belongs_to :skill
 
 ## Bonus
 
