@@ -9,7 +9,7 @@
                 email: "melissaflynn@email.com",
                 jobTitle: "Full Stack Engineer",
                 location: "San Francisco, CA"
-                aboutMe: "I'm writing this app",
+                aboutMe: "The author of this app",
                 connections: [2],
                 posts: [1],
                 comments: [2],
