@@ -99,7 +99,7 @@
     },
     ui: {
         loading: true/false,
-        modal: ture/false
+        modal: true/false
     },
     errors: {
         login: ["Incorrect username or password"],
