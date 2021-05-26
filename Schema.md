@@ -13,11 +13,11 @@
 | `created_at`              | datetime      | not null                      |
 | `updated_at`              | datetime      | not null                      |
 
-has_many :connections
+```has_many :connections
 has_many :posts
 has_many :comments
 has_many :reactions
-has_many :user_skills
+has_many :user_skills```
 
 
 ## `connections`
