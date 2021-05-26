@@ -17,7 +17,7 @@
 has_many :posts
 has_many :comments
 has_many :reactions
-has_many :user_skills```
+has_many :user_skills```)
 
 
 ## `connections`
