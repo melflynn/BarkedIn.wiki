@@ -6,9 +6,8 @@
 | `first_name`              | string        | not null, indexed             |
 | `last_name`               | string        | not null, indexed             |
 | `email`                   | string        | not null, indexed, unique     |
-| `job_title`               | string        | not null, indexed, unique     |
-| `about_me`                | string        | not null, indexed, unique     |
-| `email`                   | string        | not null, indexed, unique     |
+| `job_title`               | string        |                               |
+| `about_me`                | string        |                               |
 | `password_digest`         | string        | not null, unique              |
 | `session_token`           | string        | not null, indexed, unique     |
 | `created_at`              | datetime      | not null                      |
@@ -44,15 +43,16 @@ Joins Table
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
-## `likes`
+## `reactions`
 Joins Table
-| **Column**   | **Data Type** | **Details**                    |
-|--------------|---------------|--------------------------------|
-| `id`         | integer       | not null, primary key          |
-| `post_id`    | integer       | not null, indexed, foreign key |
-| `liker_id`   | integer       | not null, indexed, foreign key |
-| `created_at` | datetime      | not null                       |
-| `updated_at` | datetime      | not null                       |
+| **Column**        | **Data Type** | **Details**                    |
+|-------------------|---------------|--------------------------------|
+| `id`              | integer       | not null, primary key          |
+| `post_id`         | integer       | not null, indexed, foreign key |
+| `liker_id`        | integer       | not null, indexed, foreign key |
+| `reaction_type`   | string        | not null                       |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
 
 ## `skills`
 | **Column**   | **Data Type** | **Details**           |
