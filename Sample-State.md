@@ -8,7 +8,7 @@
                 lastName: "Flynn",
                 email: "melissaflynn@email.com",
                 jobTitle: "Full Stack Engineer",
-                location: "San Francisco, CA"
+                location: "San Francisco, CA",
                 aboutMe: "The author of this app",
                 connections: [2],
                 posts: [1],
@@ -22,7 +22,7 @@
                 lastName: "Biden",
                 email: "potus@email.com",
                 jobTitle: "President of the United States",
-                location: "Washington, D.C."
+                location: "Washington, D.C.",
                 aboutMe: "46th President of the United States",
                 connections: [1],
                 posts: [2],
