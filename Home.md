@@ -1,4 +1,4 @@
-Welcome to the FullStackClone wiki!
+Welcome to the BarkedIn wiki!
 
 ## Design Documents 
 
