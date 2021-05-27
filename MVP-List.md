@@ -1,4 +1,4 @@
-{My App - to be named}, a LinkedIn clone, is a social media app which allows users to connect with others in their professional network.
+BarkedIn, a LinkedIn clone, is a social media app which allows puppies to connect with others in their professional pet dog network. Users can share the tricks they know how to do and search for job openings related to their skills. 
 
 ### 1. Hosting on Heroku (01.03.21 1 day)
 
