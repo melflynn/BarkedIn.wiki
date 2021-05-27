@@ -1,2 +1,9 @@
 ## HTML
-- `GET /` `StaticPagesController#root`
+- `GET /StaticPagesController#root`
+
+## API Endpoints
+`## Users`
+- `GET /api/users`  - list of people you may know, user search feature
+- `GET /api/user`   - user profile page
+- `POST /api/users` - sign up new user
+ 
