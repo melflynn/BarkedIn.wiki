@@ -23,7 +23,7 @@
 - `DELETE /api/posts/:id` - Remove a post (and all its dependent comments) from the news feed/user activity (should only be accessible if the author_id is the current_user's id)
 
 ### `Comments`
-- `GET /api/comments` - Retrieve comments related to a single post when a user clicks to expand comments (_a few comments should be displayed before the user clicks in, and only a few more comments will display each time a user selects to see more, reactions will be fetched with comments) 
+- `GET /api/comments` - Retrieve comments related to a single post when a user clicks to expand comments (_a few comments should be displayed before the user clicks in, and only a few more comments will display each time a user selects to see more_, reactions will be fetched with comments) 
 - `POST /api/comments` - Add a comment to a post, or reply to a comment
 - `PATCH /api/posts/:id` - Edit a comment (only accessible if the author_id matches the current_user's id)
 - `DELETE /api/posts/:id` - Remove a comment (and all its dependent replies) from a post (only accessible if the author_id matches the current_user's id)
