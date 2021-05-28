@@ -8,7 +8,7 @@
 | `email`                   | string        | not null, indexed, unique     |
 | `job_title`               | string        |                               |
 | `location`                | string        |                               |
-| `about_me`                | string        |                               |
+| `about_me`                | text.         |                               |
 | `password_digest`         | string        | not null, unique              |
 | `session_token`           | string        | not null, indexed, unique     |
 | `created_at`              | datetime      | not null                      |
