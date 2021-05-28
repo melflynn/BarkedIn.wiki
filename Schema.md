@@ -3,8 +3,8 @@
 | **Column**                | **Data Type** | **Details**                   |
 |---------------------------|---------------|-------------------------------|
 | `id`                      | integer       | not null, primary key         |
-| `first_name`              | string        | not null, indexed             |
-| `last_name`               | string        | not null, indexed             |
+| `first_name`              | string        | not null.                     |
+| `last_name`               | string        | not null                      |
 | `email`                   | string        | not null, indexed, unique     |
 | `job_title`               | string        |                               |
 | `location`                | string        |                               |
@@ -14,6 +14,7 @@
 | `created_at`              | datetime      | not null                      |
 | `updated_at`              | datetime      | not null                      |
 
+- index on [first_name, last_name] pair
 - has_many :connections
 - has_many :connected_users through :connections
 - has_many :posts
