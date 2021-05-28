@@ -13,6 +13,7 @@
 - `DELETE /api/session` - logout
 
 ### `Connections`
+- `GET api/connections` - retrieve a list of a user's connections
 - `POST api/connections` - connect two users who were not previously connected
 - `DELETE api/connections/:id` - remove an existing connection (can only be performed by the current_user with the user_id or connection_id from the connection)
 
