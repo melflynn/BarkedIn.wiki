@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### `Users`
-- `GET /api/users`  - list of people you may know, user search feature
+- `GET /api/users`  - check for an email in the database, list of people you may know, user search feature
 - `GET /api/user/:id`   - user profile page
 - `POST /api/users` - sign up new user
 - `PATCH /api/users/:id` - Edit a user's info, such as location, job_title or bio
