@@ -103,8 +103,8 @@
         modal: true/false
     },
     errors: {
-        login: ["Incorrect username or password"],
-        signUpForm: ["First name can't be blank", "Last name can't be blank", "Password can't be blank"],
+        session: ["Please enter your password"],
+        user: ["User with the given id does not exist"],
     },
     session: {
         currentUserId: 1
