@@ -10,6 +10,9 @@
   - edit post modal
   - delete post modal
 - `/users/:userId` - user profile page (Profile Component, skills component)
+  - edit intro modal
+  - edit about me modal
+  - edit profile photo modal
 - `/users/:userId/connections` - user's connections (Connections component)
 - `/mynetwork`
   - pending connections component
