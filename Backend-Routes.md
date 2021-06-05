@@ -7,6 +7,7 @@
 - `GET /api/user/:id`   - user profile page
 - `POST /api/users` - sign up new user
 - `PATCH /api/users/:id` - Edit a user's info, such as location, job_title or bio
+- `DELETE /api/users/:id` - Purge a profile photo from a user
 
 ### `Session`
 - `GET /api/session` - login
