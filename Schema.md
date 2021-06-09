@@ -14,9 +14,15 @@
 | `created_at`              | datetime      | not null                      |
 | `updated_at`              | datetime      | not null                      |
 
-- index on [first_name, last_name] pair
-- has_many :connections
-- has_many :connected_users through :connections
+- index on email, first_name, last_name, session_token, [first_name, last_name] pair
+
+- Custom Associations:
+  - has_many :connections 
+  - has_many :connected_users through :connections
+  - has_many :connection_requests
+  - has_many :users_requesting_connection through :connection_requests
+  - has_many :requested_connections
+  - has_many :pending_users through :requested_connections
 - has_many :posts
 - has_many :comments
 - has_many :reactions
@@ -25,13 +31,18 @@
 
 ## `connections`
 Joins Table
-| **Column**      | **Data Type** | **Details**                    |
-|-----------------|---------------|--------------------------------|
-| `id`            | integer       | not null, primary key          |
-| `user_id`       | integer       | not null, indexed, foreign key |
-| `connection_id` | integer       | not null, indexed, foreign key |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
+| **Column**       | **Data Type** | **Details**                    |
+|------------------|---------------|--------------------------------|
+| `id`             | integer       | not null, primary key          |
+| `user_id1`       | integer       | not null, indexed, foreign key |
+| `user_id2`       | integer       | not null, indexed, foreign key |
+| `status`         | string        | not null                       |
+| `created_at`     | datetime       | not null                       |
+| `updated_at`     | datetime       | not null                       |
+
+- index on user_id1 and user_id2, [user_id1, user_id2] pair
+- check constraint to validate user_id1 < user_id2
+- status IN ('pending_user1', 'pending_user2', 'connected')
 
 - belongs_to :user
 - belongs_to :connection
