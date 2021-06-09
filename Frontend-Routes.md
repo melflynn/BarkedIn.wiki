@@ -17,4 +17,6 @@
 - `/mynetwork`
   - pending connections component
   - people you may know component
+- `/mynetwork/invitation-manager`
+  - see your sent and received connection invitations
 
